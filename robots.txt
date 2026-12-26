@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://recurpixel.github.io/sitemap.xml
+Sitemap: https://recurpixel.com/sitemap.xml
